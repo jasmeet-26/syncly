@@ -1,4 +1,4 @@
-Syncly
+**Syncly**,
 Syncly is a modern cloud-based file storage application that allows users to securely upload, manage, and access files with built-in authentication and seamless performance.
 Built using Next.js and Appwrite, Syncly delivers a clean user experience with real-time storage capabilities and scalable backend services.
 
