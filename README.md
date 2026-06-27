@@ -1,41 +1,57 @@
-<<<<<<< HEAD
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Syncly
+Syncly is a modern cloud-based file storage application that allows users to securely upload, manage, and access files with built-in authentication and seamless performance.
+Built using Next.js and Appwrite, Syncly delivers a clean user experience with real-time storage capabilities and scalable backend services.
 
-## Getting Started
+🚀 Features
+• 🔐 User Authentication (powered by Appwrite)
+• ☁️ 2GB Cloud Storage per user
+• 📁 Upload, rename, delete, and manage files
+• 🔎 Search, filter, and sort files efficiently
+• 📱 Fully responsive UI (mobile + desktop)
+• ⚡ Fast and optimized performance with Next.js
 
-First, run the development server:
+🛠️ Tech Stack
+• Frontend: Next.js (App Router), React
+• Backend / BaaS: Appwrite
+• Styling: Tailwind CSS
+• Language: TypeScript
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+📦 Getting Started
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Clone the repository
+   git clone https://github.com/jasmeet-26/syncly.git
+   cd syncly
+2. Install dependencies
+   npm install
+3. Setup environment variables
+   Create a .env.local file and add your Appwrite credentials:
+   NEXT_PUBLIC_APPWRITE_ENDPOINT=
+   NEXT_PUBLIC_APPWRITE_PROJECT=
+   NEXT_PUBLIC_APPWRITE_DATABASE=
+   NEXT_PUBLIC_APPWRITE_BUCKET=
+4. Run the development server
+   npm run dev
+5. Open in browser
+   http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+📁 Project Structure
+syncly/
+├── app/ # App Router pages & layouts
+├── components/ # Reusable UI components
+├── lib/ # Utility functions & services
+├── public/ # Static assets
+├── styles/ # Global styles
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+✨ Future Improvements
+• 📦 Increase storage tiers (free + premium plans)
+• 👥 File sharing with access controls
+• 🧠 Smart file recommendations
+• 📊 Storage usage analytics dashboard
 
-## Learn More
+📚 Acknowledgement
+This project was inspired by a tutorial from JavaScript Mastery, and extended with custom improvements and enhancements.
 
-To learn more about Next.js, take a look at the following resources:
+👩‍💻 Author
+Jasmeet Wahla
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
-# syncly
-A storage solution.
->>>>>>> 31488fb68d9c258b587d2523805bbde702a532ba
+⭐ If you found this project useful, consider giving it a star!
